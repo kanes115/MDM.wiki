@@ -1,0 +1,1 @@
+* Zawieszanie się GUI, jeśli nie uda się połączyć do którejś z maszyn docelowych
