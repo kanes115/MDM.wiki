@@ -4,3 +4,4 @@
 * https://github.com/kanes115/MDM/issues/91
 * w polu "machines" w opisie serwisu moglibyśmy nie wyświetlać id tylko nazwę maszyny może?
 * https://github.com/kanes115/MDM/blob/master/mdm/lib/deployment/deploy_decider.ex#L13 niech to będzie konfigurowalne. (Potem w dokumentacji można się pochwalić pluginową architekturą)
+* pretty print errors
