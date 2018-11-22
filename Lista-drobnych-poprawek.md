@@ -7,3 +7,4 @@
 - [ ] pretty print errors
 - [ ] Uprzątnąć logowanie (głównie backend) - usunąć wszystkie IO.inspect, ustalić, co chcemy logować i upewnić się, że to (i tylko to) jest logowane
 - [x] Reconnection to pilot
+- [ ] Usuwanie modelu w GUI
